@@ -1,0 +1,10 @@
+.app-header {
+  background-color: #282828;
+  padding: 20px;
+  text-align: center;
+}
+
+.app-header h1 {
+  color: #1DB954;
+  margin: 0;
+}
